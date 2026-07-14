@@ -1,0 +1,6 @@
+{
+  "name": "Scholara",
+  "description": "A global student network connecting students across institutions with campus hubs, study circles, and verified peer learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
